@@ -9,12 +9,31 @@
 
 ## 在 jinsb 里添加
 
-1. jinsb → **Sources** 标签页 → 添加地址：
-   `https://raw.githubusercontent.com/cz2028/jinsb-wechat-adblocker/main/public/repo.json`
-   如果 raw.githubusercontent.com 访问不了，换 jsDelivr 镜像：
-   `https://cdn.jsdelivr.net/gh/cz2028/jinsb-wechat-adblocker@main/public/repo.json`
+1. jinsb → **Sources** 标签页 → 添加地址（优先用 `gh-pages` 分支，根目录就是构建产物）：
+
+   ```
+   https://raw.githubusercontent.com/cz2028/jinsb-wechat-adblocker/gh-pages/repo.json
+   ```
+
+   raw.githubusercontent.com 访问不了时，换 jsDelivr 镜像（同一个 `gh-pages` 分支）：
+
+   ```
+   https://cdn.jsdelivr.net/gh/cz2028/jinsb-wechat-adblocker@gh-pages/repo.json
+   https://fastly.jsdelivr.net/gh/cz2028/jinsb-wechat-adblocker@gh-pages/repo.json
+   https://gcore.jsdelivr.net/gh/cz2028/jinsb-wechat-adblocker@gh-pages/repo.json
+   ```
+
+   备选（`main` 分支的 `public/` 目录，注意 jsDelivr 的 `@main` 有缓存，刚更新完可能还是旧内容）：
+
+   ```
+   https://raw.githubusercontent.com/cz2028/jinsb-wechat-adblocker/main/public/repo.json
+   https://cdn.jsdelivr.net/gh/cz2028/jinsb-wechat-adblocker@main/public/repo.json
+   ```
+
 2. **Apps** 标签页 → 选对应 App → 注入对应 tweak（注入时 App 会被弹到前台，别关 jinsb，等 20 秒左右看结果）。
 3. 需要微调时在 tweak 设置里开关模块。
+
+> 同一个地址重复添加会提示 already in the list；更新 tweak 后直接在 Sources 页下拉刷新即可。
 
 ## 仓库结构
 
@@ -26,8 +45,9 @@
 | `tweaks/DYYYLite/package.json` | DYYY Lite（抖音）：tweak 元数据、33 个开关 |
 | `tweaks/DYYYLite/tweak.js` | DYYY Lite（抖音）：全部逻辑（带中文注释） |
 | `tools/make_source.py` | 构建脚本（来自 34306/jinsb，GPL-3.0） |
-| `.github/workflows/build.yml` | 推送到 main 后自动构建 `public/` |
+| `.github/workflows/build.yml` | 推送到 main 后自动构建 `public/`，并同步发布到 `gh-pages` 分支 |
 | `public/` | 构建产物：`repo.json`、`packages/*.json`（由 Actions 生成，改源码不要改这里） |
+| `gh-pages` 分支 | 构建产物在根目录的镜像（`repo.json`、`packages/*.json`），由 Actions 在每次构建后自动发布 |
 
 ## 微信去广告
 

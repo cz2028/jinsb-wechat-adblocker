@@ -1,0 +1,20 @@
+{
+  "id": "com.abox.wechatadblocker",
+  "name": "微信去广告 (WeChat Ad Blocker)",
+  "version": "1.1.8",
+  "author": "移植自 abox.plus 的 FuckWeChatAdBlocker v1.1.8-5",
+  "section": "Apps",
+  "app": "com.tencent.xin",
+  "description": "由 FuckWeChatAdBlocker.dylib 移植的 jinsb 脚本：公众号与 WebView 广告事件/JS 桥接、朋友圈品牌时刻 (BrandTL / MagicAd)、广告数据缓存与统计、视频号广告、开屏广告，并绕过越狱/调试/Hook 检测。",
+  "prefs": [
+    { "key": "bridge", "title": "JS 桥接 / 公众号 WebView 广告事件", "kind": "switch", "default": true },
+    { "key": "brand", "title": "朋友圈品牌时刻 (BrandTL / MagicAd)", "kind": "switch", "default": true },
+    { "key": "adstore", "title": "广告数据缓存、统计与 XML 解析", "kind": "switch", "default": true },
+    { "key": "finder", "title": "视频号广告", "kind": "switch", "default": true },
+    { "key": "splash", "title": "开屏广告", "kind": "switch", "default": true },
+    { "key": "stealth", "title": "绕过越狱 / 调试 / Hook 检测", "kind": "switch", "default": true },
+    { "key": "webdebug", "title": "启用 WebView 调试功能", "kind": "switch", "default": true },
+    { "key": "url", "title": "拦截广告 URL（很耗性能）", "kind": "switch", "default": false },
+    { "kind": "note", "title": "「拦截广告 URL」会对每次 +[NSURL URLWithString:] 走一次脚本（约 1 ms/次，且只在主线程生效），默认关闭；如果开了觉得卡，就关回去。" }
+  ]
+}

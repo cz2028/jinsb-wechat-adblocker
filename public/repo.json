@@ -1,7 +1,18 @@
 {
- "name": "WeChat Ad Blocker",
- "description": "FuckWeChatAdBlocker.dylib 的 jinsb 移植版",
+ "name": "cz2028 的 tweaks",
+ "description": "微信去广告（FuckWeChatAdBlocker 移植）+ DYYY Lite（抖音）",
  "packages": [
+  {
+   "id": "com.dyyy.lite",
+   "name": "DYYY Lite (抖音)",
+   "version": "3.0.2-lite.1",
+   "author": "移植自 huami1314/DYYY v3.0.2 (MIT)",
+   "description": "huami1314/DYYY（抖音 UI tweak）的 jinsb 精简移植版：去广告（开屏/搜索广告卡/信息流广告）、去更新提示、去青少年模式弹窗、隐藏热点/标签/共创/相关视频等一堆 UI 入口、评论区具体时间、直播真实人数、评论弹幕常显、投屏 VPN 检测绕过、自动播放等。只移植了能用 hook()/always() 表达的开关型 hook，原 DYYY 的设置界面、下载、长按面板、悬浮按钮、ABTest 注入、颜色/布局类 hook 没移植。",
+   "section": "Apps",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.dyyy.lite-3.0.2-lite.1.json",
+   "sha256": "c2fa395962c64906696c6ddc50a40d4ac6be9e74ccc01b6a80e0a7c991278a26"
+  },
   {
    "id": "com.abox.wechatadblocker",
    "name": "微信去广告 (WeChat Ad Blocker)",

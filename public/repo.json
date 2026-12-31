@@ -1,0 +1,17 @@
+{
+ "name": "WeChat Ad Blocker",
+ "description": "FuckWeChatAdBlocker.dylib 的 jinsb 移植版",
+ "packages": [
+  {
+   "id": "com.abox.wechatadblocker",
+   "name": "微信去广告 (WeChat Ad Blocker)",
+   "version": "1.1.8",
+   "author": "移植自 abox.plus 的 FuckWeChatAdBlocker v1.1.8-5",
+   "description": "由 FuckWeChatAdBlocker.dylib 移植的 jinsb 脚本：公众号与 WebView 广告事件/JS 桥接、朋友圈品牌时刻 (BrandTL / MagicAd)、广告数据缓存与统计、视频号广告、开屏广告，并绕过越狱/调试/Hook 检测。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/com.abox.wechatadblocker-1.1.8.json",
+   "sha256": "80a2a21429eee1890cf84cfc538e77992d2c2cf72224774782bcead2a7bfbd63"
+  }
+ ]
+}
